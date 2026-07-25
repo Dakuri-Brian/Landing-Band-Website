@@ -1,0 +1,537 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    color: #777;
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    
+}
+
+nav ul {
+    margin: 0;
+}
+.nav li {
+    display: inline;
+    
+}
+
+.nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    padding: .5em;
+} 
+.main-nav {
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: lighter;
+    border-bottom: 1px solid rgba(255, 255, 255, .3);
+    
+}
+.main-nav li {
+padding: 0 5%;
+}
+   
+
+.nav a:hover {
+    background-color: rgba(255, 255, 255, .3)
+}
+.main-header {
+    background-color: rgba(0, 0, 0, .6);
+    background-image: url(Images/wallhaven-l39kl2.jpg);
+    /* background-image: url(Images/Header\ Background\ 1.jpg); */
+    background-blend-mode: multiply;
+    background-size: cover;
+    padding-bottom: 30px;
+}
+
+.band-name{
+    text-align: center;
+    margin: 0;
+    font-size: 4em;
+    font-family: fantasy;
+    font-weight: normal;
+    color: #fff;
+}
+.band-name-large {
+    font-size: 7em;
+    margin-top: 0.2em;
+}
+.content-section{
+    margin: 1em;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.5em;
+}
+.section-header{
+    font-family:fantasy;
+    font-weight: normal;
+    color: #333;
+    text-align: center;
+    font-size: 2.5em;
+}
+
+.about-band-image{
+    float: left;
+    height: 150px;
+    width: 150px;
+    margin: 15px;
+     border-radius: 50%;
+}
+.main-footer {
+    background-color: #56ccf5;
+    color: white;
+    padding: .25em 0;
+  
+}
+.main-footer-container {
+    display: flex;
+    align-items: center;
+    
+}
+.main-footer-container ul{
+    flex-grow: 1;
+    text-align: end;
+}
+.footer-nav li {
+    padding: 0 .5em;
+}
+.footer-nav img {
+    height: 50px;
+    width: 50px;
+}
+
+.btn{
+    text-align: center;
+    vertical-align: middle;
+    padding: .67em;
+    cursor: pointer;
+}
+
+.btn-header{
+    margin: .5em 15% 2em 15%;
+    color: #fff;
+    border: 2px solid #2d9cdb;
+    background-color: rgba(255, 255, 255, .1);
+    border-radius: 0;
+    font-size: 1.5em;
+    font-weight: lighter;
+    padding-left: 2em;
+    padding-right: 2em;
+}
+
+.btn-header:hover{
+    background-color: rgba(255, 255, 255, .3);
+}
+
+.btn-play{
+    display: block;
+    margin: 0 auto;
+    color: #2d9cdb;
+    font-size: 4em;
+    border-radius: 50%;
+    padding: 0;
+    width: 100px;
+    height: 100px;
+}
+
+.tour-row{
+    border-bottom: 1px solid black;
+    padding-bottom: 1em;
+    margin-bottom: 1em;
+}
+
+.tour-row:last-child{
+    border-bottom: none;
+    
+}
+
+.tour-item{
+    display: inline-block;
+    padding-right: .5em;
+}
+
+.tour-date{
+    color: #555;
+    font-weight: bold;
+    width: 11%;
+}
+
+.tour-city{
+    width: 24%;
+}
+
+.tour-arena{
+    width: 42%;
+}
+
+.tour.btn{
+    max-width: 19%;
+}
+
+.btn-primary{
+    background-color: #56ccf2;
+    color: #fff;
+    border: none;
+    border-radius: .3em;
+    font-weight: bold;
+}
+
+.btn-primary:hover{
+    background-color: #2d9cdb;
+}
+
+.shop-item{
+    margin-bottom: 30px;
+}
+
+.shop-item-title{
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.shop-item-image{
+    height: 250px;
+}
+
+.shop-item-details{
+    display: flex;
+    text-align: center;
+    padding: 5px;
+}
+
+.shop-item-price{
+    flex-grow: 1;
+    color: #333;
+}
+
+.shop-items{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+#music-items{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.cart-header{
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #333;
+
+}
+
+.cart-column{
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid black;
+    margin-right: 1.5em;
+    padding-bottom: 10px;
+    margin-top: 10px;
+}
+
+.cart-row{
+    display: flex;
+}
+
+.cart-item{
+width: 45%;
+}
+
+.cart-price{
+width: 20%;
+font-size: 1.2em;
+color: #333;
+}
+
+.cart-quantity{
+width: 35%;
+}
+
+.cart-item-title{
+    color: #333;
+    margin-left: .5em;
+    font-size: 1.2em;
+}
+
+.cart-item-image{
+    width: 75px;
+    height: auto;
+    border-radius:10px;
+}
+
+.btn-danger{
+    background-color: #eb5757;
+    color: #fff;
+    border: none;
+    border-radius: .3em;
+    font-weight: bold;
+}
+
+.btn-danger:hover{
+    background-color: #cc4c4c;
+}
+
+.cart-quantity-input{
+    height: 34px;
+    width: 50px;
+    border-radius: 5px;
+    border: 1px solid #56ccf2;
+    background-color: #eee;
+    color: #333;
+    padding: 0;
+    text-align: center;
+    font-size: 1.2em;
+    margin-right: 25px;
+
+}
+
+.cart-row:last-child{
+    border-bottom: 1px solid black;
+}
+
+.cart-row:last-child .cart-column{
+border: none;
+}
+
+.cart-total{
+    text-align: end;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+
+.cart-total-title{
+    font-weight: bold;
+    font-size: 1.5em;
+    color: black;
+    margin-right: 20px;
+}
+
+.cart-total-price{
+    color: #333;
+    font-size: 1.1em;
+}
+
+.btn-purchase{
+    display: block;
+    margin: 40px auto 80px auto;
+    font-size: 1.75em;
+}
+
+/* ====================================
+   RESPONSIVE MEDIA QUERIES
+   ==================================== */
+
+/* --- Tablets & smaller (≤768px) --- */
+@media (max-width: 768px) {
+    .main-nav li {
+        padding: 0 3%;
+    }
+
+    .band-name-large {
+        font-size: 5em;
+        margin-top: 0.3em;
+    }
+
+    .about-band-image {
+        height: 120px;
+        width: 120px;
+    }
+
+    .shop-item-image {
+        height: 200px;
+    }
+
+    #music-items {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 20px;
+    }
+}
+
+/* --- Phones (≤480px) --- */
+@media (max-width: 480px) {
+    /* Navigation */
+    .nav a {
+        padding: 0.4em 0.6em;
+        font-size: 0.9em;
+    }
+
+    .main-nav li {
+        padding: 0 2%;
+        display: inline-block;
+    }
+
+    nav ul {
+        padding-left: 0;
+    }
+
+    /* Band name */
+    .band-name-large {
+        font-size: 3em;
+        margin-top: 0.4em;
+    }
+
+    .band-name {
+        font-size: 2.5em;
+    }
+
+    /* Section headers */
+    .section-header {
+        font-size: 1.8em;
+    }
+
+    /* Header buttons */
+    .btn-header {
+        font-size: 1em;
+        padding-left: 1em;
+        padding-right: 1em;
+        margin: 0.5em 5% 1.5em 5%;
+    }
+
+    .btn-play {
+        font-size: 2.5em;
+        width: 70px;
+        height: 70px;
+    }
+
+    /* Tour section — stack items vertically */
+    .tour-item {
+        display: block;
+        padding-right: 0;
+        padding-bottom: 0.3em;
+        width: 100%;
+    }
+
+    .tour-date,
+    .tour-city,
+    .tour-arena {
+        width: 100%;
+        display: block;
+        text-align: left;
+    }
+
+    .tour-btn {
+        max-width: 100%;
+        width: 100%;
+        margin-top: 0.3em;
+    }
+
+    /* About image */
+    .about-band-image {
+        float: none;
+        display: block;
+        margin: 0 auto 15px auto;
+        height: 150px;
+        width: 150px;
+    }
+
+    /* Shop items — single column */
+    .shop-items {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .shop-item {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .shop-item-image {
+        height: auto;
+        width: 100%;
+        max-width: 250px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    #music-items {
+        grid-template-columns: 1fr;
+    }
+
+    /* Cart section — stack vertically */
+    .cart-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-column {
+        margin-right: 0;
+        width: 100%;
+    }
+
+    .cart-item {
+        width: 100%;
+    }
+
+    .cart-price {
+        width: 100%;
+        text-align: left;
+        padding: 5px 0;
+    }
+
+    .cart-quantity {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .cart-quantity-input {
+        margin-right: 0;
+    }
+
+    .cart-item-image {
+        width: 60px;
+    }
+
+    .cart-item-title {
+        font-size: 1em;
+    }
+
+    .cart-total {
+        text-align: center;
+        margin-right: 0;
+    }
+
+    /* Footer */
+    .main-footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-footer-container ul {
+        text-align: center;
+        padding-left: 0;
+        margin-top: 10px;
+    }
+
+    .footer-nav li {
+        padding: 0 0.3em;
+    }
+
+    .footer-nav img {
+        height: 35px;
+        width: 35px;
+    }
+
+    /* Purchase button */
+    .btn-purchase {
+        font-size: 1.3em;
+        margin: 30px auto 50px auto;
+    }
+}
